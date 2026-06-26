@@ -1,2 +1,2 @@
-# 2026_-
-3학년 졸
+# 2026_Graduation Project
+3학년 졸작
